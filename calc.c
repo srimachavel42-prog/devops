@@ -18,6 +18,12 @@ int main()
 		case '-':
 			printf("sub: %d",a-b);
 			break;
+		case '*':
+			printf("mul: %d",a*b);
+			break;
+		case '/':
+			printf("Div: %d",a/b);
+			break;
 		default:
 			printf("no operator provided:");
 			break;
